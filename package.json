@@ -1,0 +1,26 @@
+{
+  "name": "typescript-assessment-1",
+  "version": "1.0.0",
+  "description": "This project is a **TypeScript coding assessment** designed to help you practice TypeScript fundamentals through real-world logic challenges. Each question is adapted from Python exercises and rewritten in TypeScript.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmohelangMohlomi/typescript-assessment-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AmohelangMohlomi/typescript-assessment-1/issues"
+  },
+  "homepage": "https://github.com/AmohelangMohlomi/typescript-assessment-1#readme",
+  "dependencies": {
+    "@types/node": "^24.9.1",
+    "node-fetch": "^3.3.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
